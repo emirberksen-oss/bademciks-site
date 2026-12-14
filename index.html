@@ -433,7 +433,7 @@ $('#fTerms').textContent=`${tlS(CONFIG.freeLocal)} ve üzeri şehir içi ücrets
 if(S.phone_display)document.querySelectorAll('.phoneTxt').forEach(e=>e.textContent=S.phone_display);
 document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>a.href='https://wa.me/'+CONFIG.phone);
 })();
-if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)){const sc=document.createElement('script');sc.src='https://identity.netlify.com/v1/netlify-identity-widget.js';sc.onload=()=>{netlifyIdentity.on('login',()=>{location.href='/admin/'});netlifyIdentity.init()};document.head.appendChild(sc)}
+if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)){const sc=document.createElement('script');sc.src='https://identity.netlify.com/v1/netlify-identity-widget.js';sc.onload=()=>{netlifyIdentity.on('login',()=>{location.href='/admin/'})};document.head.appendChild(sc)}
 
 </script>
 </body>

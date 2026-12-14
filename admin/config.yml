@@ -1,0 +1,77 @@
+# Bademcik's Kuruyemiş — yönetim paneli ayarları (Decap CMS)
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Panelden güncellendi: {{slug}}"
+    uploadMedia: "Fotoğraf yüklendi: {{path}}"
+    deleteMedia: "Fotoğraf silindi: {{path}}"
+
+locale: tr
+publish_mode: simple
+site_url: https://bademcikskuruyemis.com
+display_url: https://bademcikskuruyemis.com
+logo_url: /img/logo.svg
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: magaza
+    label: Mağaza
+    editor:
+      preview: false
+    files:
+      - name: urunler
+        label: Ürünler ve fiyatlar
+        file: data/products.json
+        fields:
+          - name: products
+            label: Ürünler
+            label_singular: Ürün
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{fields.name}} — {{fields.price}} TL ({{fields.category}})"
+            fields:
+              - { name: name, label: Ürün adı, widget: string }
+              - name: category
+                label: Kategori
+                widget: select
+                options:
+                  - Karışık Kuruyemişler
+                  - Kavrulmuş Ürünler
+                  - Leblebi Grubu
+                  - Çiğ Ürünler
+                  - Kuru Meyveler
+                  - Çekirdekler
+                  - Paketli Ürünler
+                  - Kampanyalı Paketler
+                  - Lokumlar
+                  - Draje / Çikolata
+                  - Şekerlemeler
+                  - Kurabiye
+              - { name: price, label: "Fiyat (TL)", widget: number, value_type: float, min: 0 }
+              - name: unit
+                label: Satış birimi
+                widget: select
+                default: kg
+                options:
+                  - { label: "Kilogram (fiyat 1 kg için)", value: kg }
+                  - { label: "Paket (fiyat 1 paket için)", value: paket }
+                  - { label: "Adet (fiyat 1 adet için)", value: adet }
+              - { name: gram, label: "Paket gramajı (örnek: 250 g)", widget: string, required: false, hint: "Sadece paketli ürünlerde doldurun." }
+              - { name: image, label: Fotoğraf, widget: image, required: false, choose_url: false, hint: "Kare veya yatay, net bir fotoğraf yükleyin." }
+              - { name: active, label: Sitede göster, widget: boolean, default: true, hint: "Kapatırsanız ürün silinmeden sitede gizlenir." }
+
+      - name: ayarlar
+        label: Mağaza bilgileri
+        file: data/settings.json
+        fields:
+          - { name: phone, label: "WhatsApp numarası (başında 90, boşluksuz)", widget: string, pattern: ['^90[0-9]{10}$', "Örnek: 905533679295"] }
+          - { name: phone_display, label: "Sitede görünen telefon", widget: string }
+          - { name: address, label: Adres, widget: string }
+          - { name: hours, label: Çalışma saatleri, widget: string }
+          - { name: free_local, label: "Şehir içi ücretsiz teslimat sınırı (TL)", widget: number, value_type: int, min: 0 }
+          - { name: free_cargo, label: "Ücretsiz kargo sınırı (TL)", widget: number, value_type: int, min: 0 }
+          - { name: maps, label: Google Haritalar bağlantısı, widget: string }

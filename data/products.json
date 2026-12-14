@@ -1,0 +1,552 @@
+{
+  "products": [
+    {
+      "name": "Gala Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 680,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Özel Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 780,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Mega Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 1000,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Special Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 1250,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "İç Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 1400,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Karışık",
+      "category": "Karışık Kuruyemişler",
+      "unit": "kg",
+      "price": 850,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Tuzlu Fıstık",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 350,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kavrulmuş Kaju",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 1050,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Tuzlu Badem",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 970,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Datça Bademi",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 1350,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Antep Fıstığı",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 1900,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Siirt Fıstığı",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 1950,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Giresun İç Fındık",
+      "category": "Kavrulmuş Ürünler",
+      "unit": "kg",
+      "price": 1100,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Sarı Leblebi",
+      "category": "Leblebi Grubu",
+      "unit": "kg",
+      "price": 250,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Beyaz Nohut",
+      "category": "Leblebi Grubu",
+      "unit": "kg",
+      "price": 350,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çıtır Leblebi",
+      "category": "Leblebi Grubu",
+      "unit": "kg",
+      "price": 250,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Tuzlu Leblebi",
+      "category": "Leblebi Grubu",
+      "unit": "kg",
+      "price": 280,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Datça Bademi",
+      "category": "Çiğ Ürünler",
+      "unit": "kg",
+      "price": 1350,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Yerli Badem",
+      "category": "Çiğ Ürünler",
+      "unit": "kg",
+      "price": 950,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Ceviz İçi",
+      "category": "Çiğ Ürünler",
+      "unit": "kg",
+      "price": 880,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Kaju",
+      "category": "Çiğ Ürünler",
+      "unit": "kg",
+      "price": 1050,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Aydın Germencik Armut İncir",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 600,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Aydın Germencik Dağ İnciri",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 950,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Aydın Germencik Süzme İncir",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 1100,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Gün Kurusu Kayısı",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 1000,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Sarı Kayısı",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 800,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Cennet Hurması",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 780,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Mürdüm Eriği / Kırmızı Erik",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 900,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Yaban Mersini",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 600,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Sarı Üzüm",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 385,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Siyah Üzüm",
+      "category": "Kuru Meyveler",
+      "unit": "kg",
+      "price": 600,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Alaca Tuzlu Çekirdek",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 200,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Alaca Tuzsuz Çekirdek",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 200,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kavrulmuş Kabak Çekirdeği (Az Tuzlu)",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 700,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kavrulmuş Kabak Çekirdeği (Tuzsuz)",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 700,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Kabak Çekirdeği",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 650,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "İç Kabak Çekirdeği",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 750,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Ak Kabak Çekirdeği",
+      "category": "Çekirdekler",
+      "unit": "kg",
+      "price": 700,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Dut Kurusu",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 200,
+      "gram": "167 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kavurga",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 50,
+      "gram": "218 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Cips Fıstık",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 62.5,
+      "gram": "250 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Soslu Mısır",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 60,
+      "gram": "200 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Topi Çatlak Fıstık",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 95,
+      "gram": "340 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Ballı Susamlı Fıstık",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 100,
+      "gram": "286 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kabuklu Fıstık",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 110,
+      "gram": "400 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Patlatmalık Mısır",
+      "category": "Paketli Ürünler",
+      "unit": "paket",
+      "price": 35,
+      "gram": "500 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Yeni Mahsul Ceviz İçi",
+      "category": "Kampanyalı Paketler",
+      "unit": "paket",
+      "price": 176,
+      "gram": "200 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Tuzsuz Kavrulmuş Kırık Badem",
+      "category": "Kampanyalı Paketler",
+      "unit": "paket",
+      "price": 320,
+      "gram": "450 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çiğ Kırık Badem",
+      "category": "Kampanyalı Paketler",
+      "unit": "paket",
+      "price": 300,
+      "gram": "450 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Antep Fıstığı",
+      "category": "Kampanyalı Paketler",
+      "unit": "paket",
+      "price": 350,
+      "gram": "258 g",
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Antep Fıstıklı Çifte Kavrulmuş Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 180,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çifte Kavrulmuş Narlı Antep Fıstıklı Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 180,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Meyveli Karışık Mini Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 60,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çifte Kavrulmuş Fındıklı Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 160,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kahveli Spesiyal Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 200,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Beyaz Çikolatalı Kavunlu Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 240,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Bitter Çikolatalı Damla Sakızlı Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 200,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Frambuazlı Damla Sakızlı Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 240,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Meyveli Taş Lokum",
+      "category": "Lokumlar",
+      "unit": "paket",
+      "price": 155,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Orayolu Bisküvi Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 195,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Lotuslu Bisküvi Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 195,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Frambuazlı Bisküvi Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 195,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Çikolatalı Kaju Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 225,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Karışık Meyveli Leblebi Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 120,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Kapuçino Leblebi Draje",
+      "category": "Draje / Çikolata",
+      "unit": "paket",
+      "price": 120,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Akide Şekeri Çeşitleri",
+      "category": "Şekerlemeler",
+      "unit": "adet",
+      "price": 75,
+      "image": "",
+      "active": true
+    },
+    {
+      "name": "Taptaze Kurabiye Çeşitleri",
+      "category": "Kurabiye",
+      "unit": "adet",
+      "price": 180,
+      "image": "",
+      "active": true
+    }
+  ]
+}

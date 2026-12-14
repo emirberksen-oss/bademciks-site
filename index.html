@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bademcik’s Kuruyemiş</title>
+<meta name="claude:search" content="Bir kuruyemiş dükkânının tek sayfalık web sitesi: kuruyemiş, kuru meyve, lokum ve draje kataloğu, fiyatlarıyla. Ziyaretçi ürünleri sepete ekler ve siparişini hazır bir WhatsApp mesajı olarak gönderir. Siyah ve fıstık yeşili marka renklerinde, logolu ve sıcak fotoğraflı bir mağaza vitrini; rakamlar Montserrat yazı tipinde.">
+<meta name="description" content="Bademcik’s Kuruyemiş — 1993’ten gelen lezzet. Kuruyemiş, kuru meyve, lokum ve drajeler. 800 TL üzeri şehir içi ücretsiz teslimat, 2.500 TL üzeri ücretsiz kargo. WhatsApp’tan sipariş verin.">
+<meta property="og:title" content="Bademcik’s Kuruyemiş">
+<meta property="og:description" content="1993’ten gelen lezzet. Kuruyemiş, kuru meyve, lokum ve draje — WhatsApp’tan sipariş.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Montserrat:wght@800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Bademcik’s Kuruyemiş","url":"https://www.bademcikskuruyemis.com","telephone":"+905533679295","foundingDate":"1993","priceRange":"₺₺","address":{"@type":"PostalAddress","streetAddress":"Eski Kuyumcular, Atalar Cd. No:17 D:C","addressLocality":"Karesi","addressRegion":"Balıkesir","postalCode":"10100","addressCountry":"TR"},"geo":{"@type":"GeoCoordinates","latitude":39.6463858,"longitude":27.8820167}}</script>
+<style>
+/* VOICE: sıcak, esnaf samimiyeti, ama düzenli ve güvenilir — mahalle kuruyemişçisinin vitrini.
+   IDEA: tartı ve kese kâğıdı: ürünler kilo kilo tartılır, sepet bir "fiş" gibi büyür.
+   PICTURE: katalogdaki tahta kâseli kuruyemiş fotoğrafı, tam genişlik; üstünde kese kâğıdı rengi bir etiket.
+   COLOUR+TYPE: logonun siyahı (baskın), badem kabuğu açık zemin (destek), logonun fıstık yeşili (vurgu). Young Serif başlık + Manrope metin.
+   LAYOUT: üst menü → görsel kahraman → teslimat şeridi → hikâye → katalog (filtre+arama) → kampanya/hediye → mağaza → sepet çekmecesi. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4ece0,#1b1410);--paper:light-dark(#fffaf2,#261c16);--ink:light-dark(#2e2018,#f1e6d8);--muted:light-dark(#7a6656,#b9a796);
+--walnut:light-dark(#141414,#0b0b0b);--walnut-ink:#f4f1ea;--line:light-dark(#e3d4c1,#3a2c23);--pist:light-dark(#2b8f32,#37aa3e);--pist-ink:light-dark(#fff,#18200a);--gold:light-dark(#b8874d,#d6a66c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:700 16px Manrope,sans-serif;cursor:pointer;text-decoration:none;background:var(--pist);color:var(--pist-ink)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lead{font-size:17px;color:var(--muted);max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* Tüm rakamlar Montserrat: aynı aile adlarıyla, sadece 0-9 için tanımlanır */
+@font-face{font-family:"Young Serif";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/montserrat@5.2.5/files/montserrat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0030-0039}
+@font-face{font-family:Manrope;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/montserrat@5.2.5/files/montserrat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0030-0039}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--walnut);color:var(--walnut-ink)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo img{height:64px;width:auto;display:block;margin:-2px 0}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{background:#ffffff1a}
+.cartbtn{position:relative;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:#37aa3e;color:#fff;font:700 15px Manrope,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.cartbtn i{font-style:normal;background:#111;color:#fff;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+@media(max-width:760px){.nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.nav a{flex:none}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#">
+   <img src="img/logo.svg" alt="Bademcik’s Kuruyemiş Kahve, 1993" width="74" height="64">
+  </a>
+  <nav class="nav" aria-label="Ana menü">
+   <a href="#katalog">Ürünler</a><a href="#hikaye">Hikâyemiz</a><a href="#kampanya">Kampanyalar</a><a href="#hediye">Hediye kutusu</a><a href="#magaza">Mağaza</a>
+  </nav>
+  <button class="cartbtn" id="openCart" aria-label="Sepeti aç">Sepet <i id="cartCount">0</i></button>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(78vh,640px);display:grid;align-items:end;color:#fff;background:#3b2619}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0d0ce0 0%,#0d0d0c99 40%,#0d0d0c10 75%),linear-gradient(0deg,#0d0d0ccc,transparent 45%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:clamp(32px,6vw,80px) max(5vw,16px)}
+.tag{display:inline-block;background:#37aa3e;color:#fff;font-weight:800;font-size:14px;padding:6px 14px;border-radius:4px;transform:rotate(-2deg);box-shadow:0 2px 0 #1f6e25}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:12ch;margin:18px 0 14px}
+.hero p{font-size:clamp(17px,1.8vw,20px);max-width:44ch;margin:0 0 26px;color:#f5e9da}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff}
+</style>
+<section class="hero">
+ <img src="img/hero.jpg" alt="Tahta kâselerde badem, antep fıstığı, kaju, ceviz, kuru kayısı, incir ve lokum">
+ <div class="wrap">
+  <span class="tag">Gelenek · Kalite · Tazelik</span>
+  <h1>1993’ten gelen lezzet</h1>
+  <p>Kuruyemişten kuru meyveye, lokumdan drajeye… Her lokmada özenle seçilmiş lezzet. Sepetinizi hazırlayın, siparişiniz WhatsApp’tan bize ulaşsın.</p>
+  <div class="acts"><a class="btn" href="#katalog">Ürünleri incele</a><a class="btn ghost" href="https://wa.me/905533679295" target="_blank" rel="noopener">WhatsApp’tan yaz</a></div>
+ </div>
+</section>
+
+<style>
+.strip{background:var(--pist);color:var(--pist-ink)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:20px max(5vw,16px)}
+.strip div{display:grid;gap:4px;align-content:center;padding:2px 28px;border-left:1px solid color-mix(in srgb,currentColor 28%,transparent);font-weight:600;font-size:15px;line-height:1.35}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{font:26px/1.1 "Young Serif",serif;white-space:nowrap}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr;padding-block:8px}.strip div{border-left:0;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding:12px 0}.strip div:first-child{border-top:0}}
+</style>
+<section class="strip" aria-label="Teslimat">
+ <div class="wrap">
+  <div><b id="sLocal">800 TL+</b><span>Şehir içi ücretsiz teslimat</span></div>
+  <div><b id="sCargo">2.500 TL+</b><span>Türkiye’ye ücretsiz kargo</span></div>
+  <div><b>WhatsApp</b><span><span class="phoneTxt">0553 367 92 95</span> · hızlı sipariş</span></div>
+ </div>
+</section>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.year{font:800 clamp(72px,11vw,140px)/1 Montserrat,Manrope,system-ui,sans-serif;letter-spacing:-.03em;color:var(--gold);margin-bottom:clamp(14px,2vw,24px)}
+.story h2{margin:0 0 16px}
+.stars{display:inline-flex;gap:8px;align-items:center;margin-bottom:14px;padding:8px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-weight:700;font-size:15px;text-decoration:none}.stars span{color:#e0a526;letter-spacing:1px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.vals div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px}
+.vals b{display:block;font:20px "Young Serif",serif;margin-bottom:4px}
+.vals span{font-size:15px;color:var(--muted)}
+@media(max-width:820px){.story .wrap{grid-template-columns:1fr}.vals{grid-template-columns:1fr}}
+</style>
+<section class="band story" id="hikaye">
+ <div class="wrap">
+  <div>
+   <div class="year">1993</div>
+   <h2>Bir kuruyemiş dükkânının hikâyesi</h2>
+   <a class="stars" href="https://maps.app.goo.gl/ARU5qErg5kTsj7dYA" target="_blank" rel="noopener"><span aria-hidden="true">★★★★★</span> Google’da 5,0 · 80 yorum</a>
+   <p class="lead">Bademcik’s Kuruyemiş, 1993’ten bu yana aynı özenle çalışıyor: ürünü seçerken tazeliğine, kavururken kıvamına, tartarken müşterisine dikkat ediyor. Datça bademinden Antep fıstığına, Aydın Germencik incirinden Giresun fındığına kadar her ürünü kendi yöresinden getiriyoruz.</p>
+  </div>
+  <div>
+   <div class="vals">
+    <div><b>Gelenek</b><span>Otuz yılı aşkın tecrübe, değişmeyen tarif.</span></div>
+    <div><b>Kalite</b><span>Yöresinden seçilmiş ürün, dengeli kavrum.</span></div>
+    <div><b>Tazelik</b><span>Az ve sık kavrulur, taze tartılır.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.cat{background:var(--paper);border-block:1px solid var(--line)}
+.cathead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.search{position:relative;flex:0 1 340px}
+.search input{width:100%;min-height:48px;padding:0 16px 0 44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Manrope,sans-serif}
+.search svg{position:absolute;left:16px;top:15px}
+.chips{position:sticky;top:78px;z-index:10;background:var(--paper);display:flex;gap:8px;overflow-x:auto;padding:12px 0;margin-bottom:10px;scrollbar-width:thin}
+@media(max-width:760px){.chips{top:122px}}
+.chips button{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--walnut);color:var(--walnut-ink);border-color:var(--walnut)}
+.group{margin-top:34px}
+.group h3{font-size:26px;display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.group h3 small{font:600 14px Manrope,sans-serif;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.item{display:flex;flex-direction:column;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+.item .n{font-weight:700;font-size:16px;line-height:1.35}
+.pimg.ph{background:var(--line) url(img/logo.svg) center/34% no-repeat;opacity:.55}
+.pimg{display:block;width:calc(100% + 32px);max-width:none;margin:-16px -16px 2px;aspect-ratio:4/3;object-fit:cover;border-radius:13px 13px 0 0;background:var(--line)}
+.item .p{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
+.item .p b{font:22px "Young Serif",serif;white-space:nowrap}
+.item .p span{font-size:13px;color:var(--muted);white-space:nowrap}
+.badge{align-self:flex-start;font-size:12px;font-weight:800;background:var(--pist);color:var(--pist-ink);padding:3px 9px;border-radius:999px}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:700 20px Manrope,sans-serif;cursor:pointer}
+.qty output{min-width:64px;text-align:center;font-weight:700;font-size:15px;white-space:nowrap}
+.add{min-height:44px;width:100%;border-radius:10px;border:0;background:var(--walnut);color:var(--walnut-ink);font:700 15px Manrope,sans-serif;cursor:pointer}
+.empty{padding:40px 0;color:var(--muted);text-align:center}
+.note{margin-top:28px;font-size:14px;color:var(--muted);max-width:80ch}
+</style>
+<section class="band cat" id="katalog">
+ <div class="wrap">
+  <div class="cathead">
+   <div><h2>Ürün kataloğumuz</h2><p class="lead" style="margin:10px 0 0">Ürünü seçin, miktarı ayarlayın, sepete ekleyin. Kilogramla satılan ürünler 250 gramlık adımlarla eklenir.</p></div>
+   <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Ürün ara: kaju, incir, lokum…" aria-label="Ürün ara"></label>
+  </div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Kategoriler"></div>
+  <div id="list"></div>
+  <p class="note">İlk altı kategorideki fiyatlar kilogram fiyatıdır. Paketli ürünlerde gramaj ve paket fiyatı birlikte yazılıdır. Lokum ve drajeler paket fiyatıdır. Fiyatlar değişebilir; kesin tutar WhatsApp’ta onaylanır.</p>
+ </div>
+</section>
+
+<style>
+.camp{background:var(--walnut);color:var(--walnut-ink)}
+.camp .lead{color:#cfcabf}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.coupon{background:#fff;color:#141414;border-radius:14px;padding:20px;position:relative;display:flex;flex-direction:column;gap:8px;border:2px dashed #37aa3e}
+.coupon .g{font-size:14px;color:#7a6656;font-weight:600}
+.coupon b{font:26px "Young Serif",serif}
+.coupon .add{background:#2b8f32;color:#fff;margin-top:auto}
+@media(max-width:980px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="band camp" id="kampanya">
+ <div class="wrap">
+  <h2>Kampanyalı paketler</h2>
+  <p class="lead">Tazelik kilitli paketlerde, kampanya fiyatıyla. Tek tıkla sepete ekleyin.</p>
+  <div class="cgrid" id="camps"></div>
+ </div>
+</section>
+
+<style>
+.gift .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.box{aspect-ratio:5/4;max-height:420px;width:100%}
+.gform{display:grid;gap:12px;margin-top:22px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-weight:600;font-size:15px}
+.opts input{accent-color:var(--pist);width:18px;height:18px}
+.field{display:grid;gap:6px;font-weight:600;font-size:15px}
+.field input,.field select,.field textarea{min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:16px Manrope,sans-serif}
+@media(max-width:820px){.gift .wrap{grid-template-columns:1fr}.box{max-height:280px}}
+</style>
+<section class="band gift" id="hediye">
+ <div class="wrap">
+  <svg class="box" viewBox="0 0 500 400" role="img" aria-label="Kurdeleli hediye kutusu içinde kuruyemiş ve lokum">
+   <ellipse cx="250" cy="352" rx="200" ry="22" fill="#000" opacity=".12"/>
+   <path d="M70 170h360v170a14 14 0 0 1-14 14H84a14 14 0 0 1-14-14z" fill="#1c1c1c"/>
+   <path d="M70 170h360v26H70z" fill="#0f0f0f"/>
+   <g id="nut"><ellipse cx="0" cy="0" rx="17" ry="11" fill="#c99a62"/><path d="M-14 -2q14 -9 28 0" stroke="#e7c393" stroke-width="2" fill="none"/></g>
+   <g><use href="#nut" x="120" y="160"/><use href="#nut" x="150" y="150" transform="rotate(-20 150 150)"/><use href="#nut" x="180" y="164"/><use href="#nut" x="140" y="174"/><use href="#nut" x="200" y="150" transform="rotate(25 200 150)"/></g>
+   <g fill="#e8a7a5"><rect x="300" y="138" width="34" height="34" rx="5"/><rect x="338" y="146" width="34" height="34" rx="5" fill="#f2d48a"/><rect x="318" y="166" width="34" height="30" rx="5" fill="#f6f0e6"/></g>
+   <g fill="#2b8f32"><ellipse cx="250" cy="160" rx="12" ry="9"/><ellipse cx="268" cy="170" rx="12" ry="9"/><ellipse cx="236" cy="174" rx="12" ry="9"/></g>
+   <path d="M232 170h36v184h-36z" fill="#37aa3e"/>
+   <path d="M60 110h380v62H60z" fill="#262626" transform="rotate(-8 60 172)"/>
+   <path d="M232 92h36v66h-36z" fill="#37aa3e" transform="rotate(-8 60 172)"/>
+   <path d="M246 86c-30-40-80-38-74-10 4 18 44 18 74 10zm8 0c30-40 80-38 74-10-4 18-44 18-74 10z" fill="#2b8f32"/>
+   <circle cx="250" cy="86" r="11" fill="#1f6e25"/>
+  </svg>
+  <div>
+   <h2>Hediye kutunuzu birlikte hazırlayalım</h2>
+   <p class="lead">Bayram, misafir, söz ve nişan ya da kurumsal ikram için kutunuzun içeriğini siz seçin. Fiyat ve teslim gününü WhatsApp’tan bildirelim.</p>
+   <form class="gform" id="giftForm">
+    <div class="opts" id="giftOpts"></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">
+     <label class="field">Kaç kutu?<input id="gCount" type="number" min="1" value="1" inputmode="numeric"></label>
+     <label class="field">Bütçe (kutu başı)<select id="gBudget"><option>Fark etmez</option><option>500 TL’ye kadar</option><option>500–1.000 TL</option><option>1.000 TL üzeri</option></select></label>
+    </div>
+    <label class="field">Not (gün, isim kartı, kurdele rengi…)<input id="gNote" placeholder="Örn. Cumartesi teslim, kartta “Afiyet olsun”"></label>
+    <button class="btn" type="submit">Hediye kutusu için WhatsApp’tan yaz</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<style>
+.store{background:var(--paper);border-top:1px solid var(--line)}
+.store .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.info{display:grid;gap:14px;align-content:start}
+.info div{border-bottom:1px solid var(--line);padding-bottom:12px}
+.info b{display:block;font-size:14px;color:var(--muted);font-weight:600}
+.info span{font-size:18px;font-weight:700}
+.mapbox{position:relative;min-height:340px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e9dcc6}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.mapnote{position:absolute;left:16px;right:16px;bottom:16px;background:var(--paper);color:var(--ink);border-radius:12px;padding:12px 14px;font-size:15px;box-shadow:0 6px 20px #0002}
+</style>
+<section class="band store" id="magaza">
+ <div class="wrap">
+  <div class="info">
+   <h2>Mağazamıza bekleriz</h2>
+   <div><b>Adres</b><span id="addrText"></span></div>
+   <div><b>Telefon / WhatsApp</b><span class="phoneTxt">0553 367 92 95</span></div>
+   <div><b>Çalışma saatleri</b><span id="hoursText"></span></div>
+   <div style="border:0;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" id="dirBtn" href="#" target="_blank" rel="noopener">Yol tarifi al</a><a class="btn ghost" href="https://wa.me/905533679295" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="mapbox" id="map"></div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--walnut);color:var(--walnut-ink);padding:32px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25a35a;display:grid;place-items:center;box-shadow:0 8px 24px #0004}
+</style>
+<footer><div class="wrap"><span>© Bademcik’s Kuruyemiş · Atalar Cd. No:17, Karesi / Balıkesir</span><span id="fTerms">800 TL ve üzeri şehir içi ücretsiz teslimat · 2.500 TL ve üzeri ücretsiz kargo</span></div></footer>
+<a class="fab" href="https://wa.me/905533679295" target="_blank" rel="noopener" aria-label="WhatsApp’tan yaz"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2l-.5-.2z"/></svg></a>
+
+<style>
+.scrim{position:fixed;inset:0;background:#0007;z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:41;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s ease;box-shadow:-10px 0 30px #0003}
+.open .scrim{opacity:1;pointer-events:auto}.open .drawer{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:26px}
+.x{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.db{flex:1;overflow-y:auto;padding:8px 20px 20px}
+.line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.line .n{font-weight:700}.line .s{font-size:14px;color:var(--muted)}
+.line .t{font-weight:800;white-space:nowrap;text-align:right}
+.line .qty{grid-column:1/-1}
+.qty .rm{width:auto;padding:0 4px;margin-left:auto;border:0;background:none;color:var(--muted);text-decoration:underline;font:600 14px Manrope,sans-serif;cursor:pointer;min-height:44px}
+.meter{margin:16px 0 6px;font-size:14px}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--pist);border-radius:99px}
+.df{border-top:1px solid var(--line);padding:16px 20px;display:grid;gap:10px}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}.sum b{font:28px "Young Serif",serif;white-space:nowrap}
+.df .btn{justify-content:center;background:#25a35a;color:#fff}
+.small{font-size:13px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);z-index:50;background:var(--walnut);color:var(--walnut-ink);padding:12px 18px;border-radius:999px;font-weight:700;transition:transform .25s}
+.toast.on{transform:translate(-50%,0)}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Sepet" aria-hidden="true">
+ <div class="dh"><h3>Sepetiniz</h3><button class="x" id="closeCart" aria-label="Kapat">×</button></div>
+ <div class="db">
+  <div id="lines"></div>
+  <div id="meters"></div>
+  <div class="gform" style="margin-top:18px">
+   <label class="field">Adınız<input id="oName" autocomplete="name"></label>
+   <label class="field">Teslimat<select id="oShip"><option>Şehir içi teslimat</option><option>Kargo</option><option>Mağazadan teslim alacağım</option></select></label>
+   <label class="field" id="addrWrap">Adres<textarea id="oAddr" rows="2" autocomplete="street-address"></textarea></label>
+   <label class="field">Not<input id="oNote" placeholder="Örn. az tuzlu olsun, akşam teslim"></label>
+  </div>
+ </div>
+ <div class="df">
+  <div class="sum"><span>Tahmini toplam</span><b id="total">0 TL</b></div>
+  <button class="btn" id="sendOrder">WhatsApp’tan siparişi gönder</button>
+  <span class="small">Sipariş WhatsApp’ta hazır mesaj olarak açılır; onay ve kesin tutar oradan bildirilir.</span>
+ </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(async()=>{
+/* Ürünler ve mağaza bilgileri data/ klasöründen okunur; yönetim paneli (/admin) bu dosyaları düzenler. */
+const CAT_ORDER=["Karışık Kuruyemişler", "Kavrulmuş Ürünler", "Leblebi Grubu", "Çiğ Ürünler", "Kuru Meyveler", "Çekirdekler", "Paketli Ürünler", "Kampanyalı Paketler", "Lokumlar", "Draje / Çikolata", "Şekerlemeler", "Kurabiye"];
+const UNIT={kg:'kg',paket:'pk',adet:'ad'};
+const slug=s=>s.toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ö/g,'o').replace(/ç/g,'c').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const getJSON=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+let S,D;
+try{[S,D]=await Promise.all([getJSON('data/settings.json'),getJSON('data/products.json')])}
+catch(e){document.getElementById('list').innerHTML='<p class="empty">Ürünler şu an yüklenemedi. Lütfen sayfayı yenileyin veya WhatsApp’tan yazın.</p>';return}
+const CONFIG={phone:String(S.phone||'905533679295').replace(/\D/g,''),address:S.address||'',hours:S.hours||'',maps:S.maps||'',lat:39.6463858,lng:27.8820167,freeLocal:+S.free_local||800,freeCargo:+S.free_cargo||2500};
+const cats=[...CAT_ORDER];
+const P={};
+(D.products||[]).filter(x=>x&&x.name&&x.active!==false&&+x.price>0).forEach(x=>{
+ const c=x.category||'Diğer';if(!cats.includes(c))cats.push(c);
+ let id=slug(c+'-'+x.name);while(P[id])id+='-2';
+ P[id]={id,c,u:UNIT[x.unit]||'ad',n:String(x.name),p:+x.price,g:x.gram?String(x.gram):'',img:x.image||''};
+});
+const CATS=cats.map(c=>{const it=Object.values(P).filter(x=>x.c===c);return [c,it[0]?it[0].u:'',it]}).filter(c=>c[2].length);
+const onNetlify=location.protocol.startsWith('http')&&!/claude/.test(location.hostname);
+const imgURL=p=>onNetlify&&p.startsWith('/')?'/.netlify/images?url='+encodeURIComponent(p)+'&w=640&fm=webp&q=75':p.replace(/^\//,'');
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const tl=v=>v.toLocaleString('tr-TR',{maximumFractionDigits:2})+' TL';
+const step=u=>u==='kg'?0.25:1;
+const qlabel=(u,q)=>u==='kg'?(q<1?Math.round(q*1000)+' g':q.toLocaleString('tr-TR')+' kg'):q+(u==='pk'?' paket':' adet');
+const unitL=x=>x.u==='kg'?'/ kg':x.u==='pk'?(x.g?x.g+' paket':'/ paket'):'/ adet';
+
+let cart={};try{cart=JSON.parse(localStorage.getItem('bk-cart')||'{}')||{}}catch(e){}
+for(const k in cart)if(!P[k])delete cart[k];
+const save=()=>{try{localStorage.setItem('bk-cart',JSON.stringify(cart))}catch(e){}};
+const pick={};
+
+let active='Tümü';
+const catNames=['Tümü',...CATS.map(c=>c[0])];
+function chips(){$('#chips').innerHTML=catNames.map(c=>`<button type="button" aria-pressed="${c===active}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}
+function card(x,ph){const q=pick[x.id]??step(x.u);return `<div class="item">${x.img?`<img class="pimg" src="${esc(imgURL(x.img))}" data-raw="${esc(x.img.replace(/^\//,''))}" onerror="if(this.dataset.raw&&!this.src.endsWith(this.dataset.raw)){this.src=this.dataset.raw}" alt="${esc(x.n)}" loading="lazy">`:ph?'<div class="pimg ph" aria-hidden="true"></div>':''}${x.c==='Kampanyalı Paketler'?'<span class="badge">Kampanya</span>':''}<span class="n">${esc(x.n)}</span><div class="p"><b>${tl(x.p)}</b><span>${esc(unitL(x))}</span></div><div class="qty"><button type="button" data-d="-1" data-id="${x.id}" aria-label="Azalt">−</button><output>${qlabel(x.u,q)}</output><button type="button" data-d="1" data-id="${x.id}" aria-label="Artır">+</button></div><button class="add" type="button" data-add="${x.id}">Sepete ekle · ${tl(x.p*q)}</button></div>`}
+function list(){
+ const q=$('#q').value.trim().toLocaleLowerCase('tr');
+ let html='';
+ CATS.forEach(([c,u])=>{
+  if(active!=='Tümü'&&active!==c)return;
+  const items=Object.values(P).filter(x=>x.c===c&&(!q||x.n.toLocaleLowerCase('tr').includes(q)));
+  if(!items.length)return;
+  html+=`<div class="group"><h3>${esc(c)} <small>${u==='kg'?'kilogram fiyatı':u==='pk'?'paket fiyatı':''}</small></h3><div class="grid">${items.map(x=>card(x,items.some(y=>y.img))).join('')}</div></div>`;
+ });
+ $('#list').innerHTML=html||`<p class="empty">“${esc($('#q').value)}” için ürün bulunamadı. WhatsApp’tan sorabilirsiniz.</p>`;
+}
+function camps(){$('#kampanya').hidden=!Object.values(P).some(x=>x.c==='Kampanyalı Paketler');$('#camps').innerHTML=Object.values(P).filter(x=>x.c==='Kampanyalı Paketler').map(x=>`<div class="coupon"><span class="g">${esc(x.g)} paket</span><span style="font-weight:700;font-size:17px">${esc(x.n)}</span><b>${tl(x.p)}</b><button class="add" type="button" data-add1="${x.id}">Sepete ekle</button></div>`).join('')}
+
+function total(){return Object.entries(cart).reduce((s,[k,q])=>s+P[k].p*q,0)}
+function renderCart(){
+ const ent=Object.entries(cart);
+ $('#cartCount').textContent=ent.length;
+ $('#lines').innerHTML=ent.length?ent.map(([k,q])=>{const x=P[k];return `<div class="line"><div><div class="n">${esc(x.n)}</div><div class="s">${tl(x.p)} ${esc(unitL(x))}</div></div><div class="t">${tl(x.p*q)}</div><div class="qty"><button type="button" data-cd="-1" data-id="${k}" aria-label="Azalt">−</button><output>${qlabel(x.u,q)}</output><button type="button" data-cd="1" data-id="${k}" aria-label="Artır">+</button><button type="button" class="rm" data-rm="${k}">Kaldır</button></div></div>`}).join(''):'<p class="empty">Sepetiniz boş. Katalogdan ürün ekleyin.</p>';
+ const t=total();
+ const m=(lim,txt)=>{const p=Math.min(100,t/lim*100);return `<div class="meter">${t>=lim?'✓ '+txt+' kazandınız':`${txt} için <b>${tl(lim-t)}</b> daha`}<div class="bar"><i style="width:${p}%"></i></div></div>`};
+ $('#meters').innerHTML=ent.length?m(CONFIG.freeLocal,'Şehir içi ücretsiz teslimat')+m(CONFIG.freeCargo,'Ücretsiz kargo'):'';
+ $('#total').textContent=tl(t);
+ save();
+}
+let tt;function toast(s){const e=$('#toast');e.textContent=s;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
+const add=(id,q)=>{cart[id]=+((cart[id]||0)+q).toFixed(2);renderCart();toast(P[id].n+' sepete eklendi')};
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.c){active=b.dataset.c;chips();list();return}
+ if(b.dataset.d){const x=P[b.dataset.id],s=step(x.u);pick[x.id]=Math.max(s,+((pick[x.id]??s)+s*b.dataset.d).toFixed(2));list();document.querySelector(`[data-id="${x.id}"][data-d="1"]`)?.focus();return}
+ if(b.dataset.add){add(b.dataset.add,pick[b.dataset.add]??step(P[b.dataset.add].u));return}
+ if(b.dataset.add1){add(b.dataset.add1,1);return}
+ if(b.dataset.cd){const k=b.dataset.id,s=step(P[k].u);cart[k]=+(cart[k]+s*b.dataset.cd).toFixed(2);if(cart[k]<=0)delete cart[k];renderCart();return}
+ if(b.dataset.rm){delete cart[b.dataset.rm];renderCart();return}
+});
+$('#q').addEventListener('input',()=>{active='Tümü';chips();list()});
+
+const setOpen=o=>{document.body.classList.toggle('open',o);$('#drawer').setAttribute('aria-hidden',!o);if(o)$('#closeCart').focus()};
+$('#openCart').onclick=()=>setOpen(true);$('#closeCart').onclick=()=>setOpen(false);$('#scrim').onclick=()=>setOpen(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+$('#oShip').onchange=()=>{$('#addrWrap').style.display=$('#oShip').value.startsWith('Mağaza')?'none':''};
+
+const wa=t=>`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(t)}`;
+const go=u=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()};
+$('#sendOrder').onclick=()=>{
+ const ent=Object.entries(cart);if(!ent.length){toast('Sepetiniz boş');return}
+ let t="Merhaba, Bademcik’s Kuruyemiş’ten sipariş vermek istiyorum:\n\n";
+ ent.forEach(([k,q])=>{const x=P[k];t+=`• ${x.n}${x.g?' ('+x.g+')':''} — ${qlabel(x.u,q)} — ${tl(x.p*q)}\n`});
+ t+=`\nTahmini toplam: ${tl(total())}\nTeslimat: ${$('#oShip').value}\n`;
+ if($('#oName').value.trim())t+=`Ad: ${$('#oName').value.trim()}\n`;
+ if(!$('#oShip').value.startsWith('Mağaza')&&$('#oAddr').value.trim())t+=`Adres: ${$('#oAddr').value.trim()}\n`;
+ if($('#oNote').value.trim())t+=`Not: ${$('#oNote').value.trim()}\n`;
+ go(wa(t));
+};
+
+const GIFT=["Karışık kuruyemiş","Antep fıstığı","Badem","Kuru meyve","Lokum","Draje / çikolata","Akide şekeri"];
+$('#giftOpts').innerHTML=GIFT.map((g,i)=>`<label><input type="checkbox" value="${esc(g)}" ${i<2?'checked':''}>${esc(g)}</label>`).join('');
+$('#giftForm').addEventListener('submit',e=>{e.preventDefault();
+ const sel=[...document.querySelectorAll('#giftOpts input:checked')].map(i=>i.value);
+ let t=`Merhaba, hediye kutusu hazırlatmak istiyorum.\nİçerik: ${sel.join(', ')||'Önerinize göre'}\nAdet: ${$('#gCount').value||1} kutu\nBütçe: ${$('#gBudget').value}\n`;
+ if($('#gNote').value.trim())t+=`Not: ${$('#gNote').value.trim()}\n`;
+ go(wa(t+'\nFiyat ve teslim günü bilgisi alabilir miyim?'));
+});
+
+/* Mağaza */
+$('#addrText').textContent=CONFIG.address||'Adres yakında eklenecek';
+$('#hoursText').textContent=CONFIG.hours||'WhatsApp’tan sorabilirsiniz';
+const mq=encodeURIComponent(CONFIG.address||'Bademcik’s Kuruyemiş');
+$('#dirBtn').href=CONFIG.maps||('https://www.google.com/maps/search/?api=1&query='+mq);
+const embed=CONFIG.address&&!/claude/.test(location.hostname);
+$('#map').innerHTML=(embed?`<iframe loading="lazy" title="Mağaza konumu" src="https://maps.google.com/maps?q=${CONFIG.lat},${CONFIG.lng}&z=17&output=embed"></iframe>`:'')+
+ `<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="400" fill="#e9dcc6"/><g stroke="#fffaf2" stroke-width="18" fill="none"><path d="M-20 120 620 80"/><path d="M-20 300 620 340"/><path d="M180-20 230 420"/><path d="M430-20 400 420"/></g><g stroke="#f6eddd" stroke-width="7" fill="none"><path d="M-20 210 620 200"/><path d="M310-20 320 420"/></g><path d="M300 236c0-30-22-44-22-66a22 22 0 0 1 44 0c0 22-22 36-22 66z" fill="#1f6e25"/><circle cx="300" cy="170" r="9" fill="#fff"/></svg>`+
+ `<div class="mapnote">${CONFIG.address?esc(CONFIG.address):'Harita, mağaza adresi eklendiğinde burada görünecek.'}</div>`;
+if(embed){$('#map svg').remove();$('#map .mapnote').remove()}
+
+chips();list();camps();renderCart();
+const tlS=v=>v.toLocaleString('tr-TR')+' TL';
+$('#sLocal').textContent=tlS(CONFIG.freeLocal)+'+';$('#sCargo').textContent=tlS(CONFIG.freeCargo)+'+';
+$('#fTerms').textContent=`${tlS(CONFIG.freeLocal)} ve üzeri şehir içi ücretsiz teslimat · ${tlS(CONFIG.freeCargo)} ve üzeri ücretsiz kargo`;
+if(S.phone_display)document.querySelectorAll('.phoneTxt').forEach(e=>e.textContent=S.phone_display);
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>a.href='https://wa.me/'+CONFIG.phone);
+})();
+if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)){const sc=document.createElement('script');sc.src='https://identity.netlify.com/v1/netlify-identity-widget.js';sc.onload=()=>{netlifyIdentity.on('login',()=>{location.href='/admin/'});netlifyIdentity.init()};document.head.appendChild(sc)}
+
+</script>
+</body>
+</html>

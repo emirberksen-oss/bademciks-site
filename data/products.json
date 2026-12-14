@@ -1,6 +1,27 @@
 {
   "products": [
     {
+      "unit": "paket",
+      "active": true,
+      "name": "Çikolatalı çıtır kadayıf ",
+      "category": "Draje / Çikolata",
+      "price": 225
+    },
+    {
+      "unit": "kg",
+      "active": true,
+      "name": "Tahinli çikolatalı incir",
+      "category": "Şekerlemeler",
+      "price": 1245
+    },
+    {
+      "unit": "kg",
+      "active": true,
+      "name": "Zarlı kaju",
+      "category": "Kavrulmuş Ürünler",
+      "price": 1100
+    },
+    {
       "name": "Gala Karışık (tuzlu fındık, tuzlu fıstık, kaju, badem)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
@@ -9,7 +30,7 @@
       "active": true
     },
     {
-      "name": "Özel Karışık",
+      "name": "Özel Karışık (çıtır leblebi, badem, tuzlu fıstık, kaju, antep fıstığı,fındık)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
       "price": 780,
@@ -17,7 +38,7 @@
       "active": true
     },
     {
-      "name": "Mega Karışık",
+      "name": "Mega Karışık (tuzlu fıstık, kaju, badem, fındık, antep fıstığı)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
       "price": 1000,
@@ -25,7 +46,7 @@
       "active": true
     },
     {
-      "name": "Special Karışık",
+      "name": "Special Karışık (siirt fıstığı, badem, kaju, fındık)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
       "price": 1250,
@@ -33,7 +54,7 @@
       "active": true
     },
     {
-      "name": "İç Karışık",
+      "name": "İç Karışık (iç antep, badem, kaju, fındık)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
       "price": 1400,
@@ -41,7 +62,7 @@
       "active": true
     },
     {
-      "name": "Çiğ Karışık",
+      "name": "Çiğ Karışık ( tüm ürünler çiğ; kaju, badem, fındık, ceviz, siyah üzüm, yaban mersini)",
       "category": "Karışık Kuruyemişler",
       "unit": "kg",
       "price": 850,
